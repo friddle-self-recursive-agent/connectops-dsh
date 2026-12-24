@@ -8,10 +8,11 @@ spec:
   mode: http
   trustLevel: external
   faces: [ConnectOps]
-  ops: [model-list]
+  ops: [model-list, status]
   config:
     modelProvider: dsh
     modelProtocol: openai-models-v1
     modelTitle: DSH
     modelRole: agent
     agentAuthScheme: bearer
+    modelParameters: [defaultModel, models, modelTiers, reasoningEffort]
